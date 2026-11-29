@@ -1,12 +1,12 @@
 i am currently working as a swe!
 
 -  out of gratitude, for each day of this life i have been given, i will study 2 go games. (07.29.2026-)
-    -  days: 90
-    -  go games studied: 73
-    -  hp: -107
-    -  exempt days: 28
-        -  sick/medical: 08/[12|13|29] 10/[03|10] 11/14
-        -  medical?: 09[12|26] 10/[17|24] 11/07
+    -  days: 93
+    -  go games studied: 76
+    -  hp: -110
+    -  exempt days: 30
+        -  sick/medical: 08/[12|13|29] 10/[03|10] 11/14 11/26
+        -  medical?: 09[12|26] 10/[17|24] 11/07 11/28
         -  travel to go tournament:
         -  go tournament:
             - 09/[05|06]
