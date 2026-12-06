@@ -1,15 +1,15 @@
 i am currently working as a swe!
 
 -  out of gratitude, for each day of this life i have been given, i will study 2 go games. (07.29.2026-)
-    -  days: 96
+    -  days: 97
     -  go games studied: 79.1
-    -  hp: -112.9
-    -  exempt days: 30
+    -  hp: -114.9
+    -  exempt days: 32
         -  sick/medical: 08/[12|13|29] 10/[03|10] 11/14 11/26
         -  medical?: 09[12|26] 10/[17|24] 11/07 11/28
-        -  travel to go tournament:
+        -  travel to go tournament: 12/[04]
         -  go tournament:
-            - 09/[05|06]
+            - 09/[05|06] 12/05
             - self-paired rated league: 08/[02|09|11|20|23|25|26|30] 09/[03|13|20] 10/[04|11|18] 11/[01|08]
 -  legacy and fun facts
     - 63 3-min goproblems rush (03.17.2024)
