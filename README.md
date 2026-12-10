@@ -18,6 +18,7 @@ i am currently working as a swe!
     - ahead of sumire (GOAT puzzler) on 1k 101weiqi leaderboard (09.04.2025)
     - 10/10 on all 101weiqi skill tests up to and including 5d, first 15x exactly 50% passrate (intentional) and misc goproblems accomplishments
     - technically placed ahead of michael chen, jeremy chiu and alan huang in gotham spring tournament 2026 Open division
+    - played an 84% accurate/0.5-pt avg move loss game in the 2026 CT Open Final, despite intentionally going for fun and unfamiliar opening lines. (sign of good things to come wrt game understanding)
     - played well enough in an irl tournament game that my 7d opponent accused me of using 'advanced technology' and asked to inspect my glasses (one of only two cases i'm aware of in the history of the american go scene)
     - mostly self taught, here somehow despite lack of typical hs or uni or go school experience
 - advice
