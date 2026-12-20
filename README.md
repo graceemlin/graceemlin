@@ -1,15 +1,15 @@
 i am currently working as a swe!
 
 -  out of gratitude, for each day of this life i have been given, i will study 2 go games. (07.29.2026-)
-    -  days: 106
+    -  days: 108
     -  go games studied: 81
-    -  hp: -131
-    -  exempt days: 33
+    -  hp: -135
+    -  exempt days: 35
         -  sick/medical: 08/[12|13|29] 10/[03|10] 11/14 11/26 12/06
         -  medical?: 09[12|26] 10/[17|24] 11/07 11/28
-        -  travel to go tournament: 12/[04]
+        -  travel to go tournament: 12/[04|18]
         -  go tournament:
-            - 09/[05|06] 12/05
+            - 09/[05|06] 12/[05|19]
             - self-paired rated league: 08/[02|09|11|20|23|25|26|30] 09/[03|13|20] 10/[04|11|18] 11/[01|08]
 -  legacy and fun facts
     - 63 3-min goproblems rush (03.17.2024)
@@ -20,6 +20,7 @@ i am currently working as a swe!
     - technically placed ahead of michael chen, jeremy chiu and alan huang in gotham spring tournament 2026 Open division
     - played an 84% accurate/0.5-pt avg move loss game in the 2026 CT Open Final, despite intentionally going for fun and unfamiliar opening lines. (sign of good things to come wrt game understanding)
     - played well enough in an irl tournament game that my 7d opponent accused me of using 'advanced technology' and asked to inspect my glasses (one of only two cases i'm aware of in the history of the american go scene)
+    - won a game where i played a 6-7 opening as white in the 2026 New York Grand Finals, placed 3rd.
     - mostly self taught, here somehow despite lack of typical hs or uni or go school experience
 - advice
     - cs resources:
